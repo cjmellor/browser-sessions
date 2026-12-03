@@ -124,7 +124,7 @@ BrowserSessions::getUserLastActivity(human: true);
 
 ## Credits
 
- - [Chris Mellor](https://github.com/cjmellor)
+ - [Chris Mellor](https://mellor.pizza/?utm_source=github&utm_medium=readme&utm_campaign=browser-sessions), a freelance Laravel and PHP developer ([GitHub](https://github.com/cjmellor))
 
 ## License
 
